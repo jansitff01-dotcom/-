@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Кешірім</title>
+  <title>фатима</title>
   <style>
     body {
       margin: 0;
@@ -40,7 +40,7 @@
   </style>
 </head>
 <body>
-  <h1 id="title">Айпатша мені кешірші</h1>
+  <h1 id="title">Фатима лохснба?</h1>
   <div class="btns">
     <button id="yes">Иә</button>
     <button id="no">Жоқ</button>
@@ -61,7 +61,7 @@
     noBtn.addEventListener('touchstart', (e) => { e.preventDefault(); moveNo(); });
 
     yesBtn.addEventListener('click', () => {
-      title.textContent = 'Рақмет! Жақсы көремін ❤️';
+      title.textContent = 'былген едым';
       noBtn.style.display = 'none';
     });
   </script>
